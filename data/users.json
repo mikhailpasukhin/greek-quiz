@@ -1,0 +1,14 @@
+[
+  {
+    "username": "mp",
+    "password": "123qweASD",
+    "displayName": "MP",
+    "role": "owner"
+  },
+  {
+    "username": "user",
+    "password": "123456qwerty",
+    "displayName": "User",
+    "role": "student"
+  }
+]

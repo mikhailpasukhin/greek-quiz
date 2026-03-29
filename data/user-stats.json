@@ -1,0 +1,30 @@
+[
+  {
+    "username": "mp",
+    "studiedWords": 46,
+    "masteredWords": 19,
+    "listsInProgress": 3,
+    "quizSessions": 14,
+    "accuracy": 84,
+    "weeklyGoal": 60,
+    "recentActivity": [
+      "Повторил 12 слов из списка «База: дом и быт».",
+      "Завершил 3 сессии быстрого квиза.",
+      "Добавление новых списков и слов запланировано в следующем шаге."
+    ]
+  },
+  {
+    "username": "user",
+    "studiedWords": 21,
+    "masteredWords": 8,
+    "listsInProgress": 2,
+    "quizSessions": 6,
+    "accuracy": 71,
+    "weeklyGoal": 35,
+    "recentActivity": [
+      "Выучил 6 новых слов из списка про еду.",
+      "Прошел 1 сессию быстрого квиза без ошибок на первых 4 вопросах.",
+      "Следующая цель: закончить список «База: город и ориентиры»."
+    ]
+  }
+]
